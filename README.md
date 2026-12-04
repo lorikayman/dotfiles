@@ -11,7 +11,7 @@ Apply:
 ```shell
 sh -c "$(curl -fsLS https://chezmoi.io/get)" -- \
   init \
-    --apply lorilorimori \
+    --apply lorikayman \
 && ~/.local/share/chezmoi/packages.linux.sh
 ```
 
@@ -20,4 +20,8 @@ powershell.exe `
   -ExecutionPolicy Bypass `
   -File ".local\share\chezmoi\packages.windows.ps1"
 ```
+
+## Contents
+
+chezmoi source state. Naming: `dot_x` deploys to `$HOME/.x`; the `private_` prefix makes the deployed file or directory owner-only, not recursive into children; unprefixed top-level directories deploy as-is relative to the home directory (used for Windows profile data).
 
