@@ -1,0 +1,22 @@
+{
+  "lastChangelogVersion": "1.8.0",
+  "packages": [
+    "npm:@dietrichgebert/ponytail"
+  ],
+  "defaultModel": "unsloth/qwen3.8-27b",
+  "extensions": [
+  ],
+  "extensionChangelogVersions": {
+  },
+  "terminal": {
+    "showTerminalProgress": true
+  },
+  "httpIdleTimeoutMs": 300000,
+  "hideThinkingBlock": false,
+  "enableInstallTelemetry": false,
+  "tuiMode": "fullscreen",
+  "theme": "system",
+  "compaction": {
+    "enabled": true
+  }
+}
