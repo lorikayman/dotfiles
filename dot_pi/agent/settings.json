@@ -1,13 +1,12 @@
 {
-  "lastChangelogVersion": "1.8.0",
+  "lastChangelogVersion": "1.10.0",
   "packages": [
-    "npm:@dietrichgebert/ponytail"
+    "npm:@dietrichgebert/ponytail",
+    "npm:@juicesharp/rpiv-ask-user-question"
   ],
-  "defaultModel": "unsloth/qwen3.8-27b",
-  "extensions": [
-  ],
-  "extensionChangelogVersions": {
-  },
+  "defaultModel": "unsloth/qwen4-35b-a3b",
+  "extensions": [],
+  "extensionChangelogVersions": {},
   "terminal": {
     "showTerminalProgress": true
   },
