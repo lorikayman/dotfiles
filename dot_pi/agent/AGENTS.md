@@ -6,8 +6,7 @@ Behavioral guidelines to reduce common LLM coding mistakes. Merge with project-s
 
 ## Approach
 
-- ALWAYS respond in simple sentences and terms, prefer ASD-STE100 specification of **Simplified Technical English**, rely on a skill `asd-ste100` if one is available. Be PRECISE and CONCISE, no prose unless asked to elaborate on a topic.
-- Do NOT perform web requests (i.e. via curl) unless explicitly asked. But, if web search tools are available, use them on-demand without asking permission.
+- Web search is fine — use search tools on-demand without asking permission. Do NOT fetch arbitrary web content with curl or wget unless explicitly asked.
 - Do NOT search passwords, tokens or other credentials across the system unless pointed out to use them.
 
 ## 1. Think Before Coding

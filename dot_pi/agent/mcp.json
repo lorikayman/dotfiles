@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ddgs": {
+      "command": "ddgs",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}
