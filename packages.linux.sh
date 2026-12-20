@@ -92,7 +92,11 @@ sudo apt install $PKGS_MISC
 # js ecosystem management
 volta install node@lts
 volta install npm
+# bun js runtime installed and amanaged via volta
 volta install bun
+
+# mcp server for web search via duckduckgo 
+uv tool install 'ddgs[mcp]'
 
 # misc
 $CURL_ANY \
