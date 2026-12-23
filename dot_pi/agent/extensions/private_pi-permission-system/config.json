@@ -7,7 +7,6 @@
     },
     "bash": {
       "*": "allow",
-      "rm -rf *": "deny",
       "sudo *": "ask"
     },
     "external_directory": "allow",
