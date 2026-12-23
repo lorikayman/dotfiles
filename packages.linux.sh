@@ -97,6 +97,7 @@ volta install bun
 
 # mcp server for web search via duckduckgo 
 uv tool install 'ddgs[mcp]'
+uv tool install mcp-server-git
 
 # misc
 $CURL_ANY \
