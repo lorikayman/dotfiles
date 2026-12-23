@@ -1,0 +1,18 @@
+{
+  "permission": {
+    "*": "allow",
+    "path": {
+      "*": "allow",
+      "~/.ssh/*": "deny"
+    },
+    "bash": {
+      "*": "allow",
+      "rm -rf *": "deny",
+      "sudo *": "ask"
+    },
+    "external_directory": "allow",
+    "mcp": {
+      "git_remote": "ask"
+    }
+  }
+}

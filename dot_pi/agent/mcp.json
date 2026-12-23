@@ -5,6 +5,9 @@
       "args": [
         "mcp"
       ]
+    },
+    "git": {
+      "command": "mcp-server-git"
     }
   }
 }

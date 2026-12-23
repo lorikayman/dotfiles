@@ -3,11 +3,14 @@
   "packages": [
     "npm:@dietrichgebert/ponytail",
     "npm:@juicesharp/rpiv-ask-user-question",
-    "npm:pi-session-switch"
+    "npm:pi-session-switch",
+    "npm:@gotgenes/pi-permission-system"
   ],
   "defaultModel": "unsloth/qwen4-35b-a3b",
   "extensions": [],
-  "extensionChangelogVersions": {},
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "57.0.0"
+  },
   "terminal": {
     "showTerminalProgress": true
   },
